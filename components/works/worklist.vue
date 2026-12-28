@@ -15,7 +15,7 @@
               </a>
             </li>
             <li>
-              <a href="https://www.youtube.com/watch?v=Vs9sqB-NrlA"
+              <a href="https://steamcommunity.com/games/2272590/announcements/detail/695404803470132720"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Mind Disorder / "Rizline"</span>
@@ -24,7 +24,7 @@
               </a>
             </li>
             <li>
-              <a href="https://bemaniwiki.com/index.php?SOUND+VOLTEX+%E2%88%87/%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88"
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/remix/12/index.html#:~:text=FILE%20NO.001-,Oblivious%20Eutopia,-Alkome(%E7%AC%AC8"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Oblivious Eutopia / Konami Amusement "SOUND VOLTEX"</span>
@@ -33,19 +33,11 @@
               </a>
             </li>
             <li>
-              <a href="https://bemaniwiki.com/?SOUND+VOLTEX+%E2%88%87/%E6%96%B0%E6%9B%B2%E9%9B%91%E8%A8%98/BEMANI%E3%83%BB%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%83%BB%E3%81%9D%E3%81%AE%E4%BB%96"
+              <a href="https://x.com/Alkome0x63/status/2062411747538153734"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Solitary Poison / Konami Amusement "SOUND VOLTEX"</span>
                   <span class="note">楽曲提供</span>
-                </p>
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/okotayuni/status/2034213591168229535" target="_blank" rel="noopener noreferrer">
-                <p>
-                  <span class="title">怠田ユニ - 未来スパーク / ギガンティック・ラブ</span>
-                  <span class="note">1st Album "GIGA" 収録(作曲)</span>
                 </p>
               </a>
             </li>
@@ -71,7 +63,7 @@
               </a>
             </li>
             <li>
-              <a href="https://x.com/Alkome0x63/status/1976950655168290974" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=tHiNZQ7UkH0" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Rising Fist / "ORIENTAL RADIANCE Vol.1"</span>
                   <span class="note">楽曲提供</span>
@@ -111,7 +103,7 @@
               </a>
             </li>
             <li>
-              <a href="https://bemaniwiki.com/?%E3%83%9D%E3%83%A9%E3%83%AA%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89/%E5%8F%8E%E9%8C%B2%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88"
+              <a href="https://x.com/PolarisChord573/status/1942782030837866884"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Innocent / "ポラリスコード"</span>
@@ -120,7 +112,7 @@
               </a>
             </li>
             <li>
-              <a href="https://www.youtube.com/watch?v=2z5LwiMgUn8"
+              <a href="https://x.com/jubeat_staff/status/1876918365484396551"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">回せ！グルーヴ開発部 - はらぺこヒーロー / Konami Amusement "jubeat beyond the Ave."</span>
@@ -134,7 +126,7 @@
           <p class="text-3xl font-black py-3">2024</p>
           <ol>
             <li>
-              <a href="https://x.com/Alkome0x63/status/1858123131170529367" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=dNE16ZRqcn4" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">怠田ユニ - ギガンティック・ラブ</span>
                   <span class="note">楽曲提供(作曲)</span>
@@ -142,7 +134,7 @@
               </a>
             </li>
             <li>
-              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/30/index.html#:~:text=FILE%20NO.005-,Lunatic%20Mare,-Alkome(%E7%AC%AC7"
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/30/index.html#:~:text=FILE%20NO.010-,Lunatic%20Mare,-Alkome(%E7%AC%AC7"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Lunatic Mare / Konami Amusement "SOUND VOLTEX"</span>
@@ -153,7 +145,7 @@
           </ol>
           <ol>
             <li>
-              <a href="https://p.eagate.573.jp/game/ddr/25th/music/index.html#:~:text=%E3%81%9F%E3%82%89%E5%AC%89%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%EF%BC%81-,Origin%20Pulsation,-Alkome"
+              <a href="https://p.eagate.573.jp/game/ddr/25th/music/index.html#:~:text=Origin%20Pulsation"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Origin Pulsation / Konami Amusement "Dance Dance Revolution"</span>
@@ -164,7 +156,7 @@
           </ol>
           <ol>
             <li>
-              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/31/index.html#:~:text=FILE%20NO.006-,Inevitable%20Magic,-Alkome(%E7%AC%AC6"
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/31/index_3.html#:~:text=FILE%20NO.009-,Inevitable%20Magic,-Alkome"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Inevitable Magic / Konami Amusement "SOUND VOLTEX"</span>
