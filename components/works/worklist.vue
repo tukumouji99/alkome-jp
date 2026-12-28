@@ -4,10 +4,137 @@
       <p class="text-4xl font-black py-4">Works</p>
       <ul>
         <li>
+          <p class="text-3xl font-black py-3">2026</p>
+          <ol>
+            <li>
+              <a href="https://www.youtube.com/watch?v=gxnb9KHn2cc" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Cosmic ERA / Konami Amusement "beatmania IIDX"</span>
+                  <span class="note">BEMANI PRO LEAGUE -SEASON 6- ROUND1 チームイメージミュージック</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://steamcommunity.com/games/2272590/announcements/detail/695404803470132720"
+                target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Mind Disorder / "Rizline"</span>
+                  <span class="note">収録</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/remix/12/index.html#:~:text=FILE%20NO.001-,Oblivious%20Eutopia,-Alkome(%E7%AC%AC8"
+                target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Oblivious Eutopia / Konami Amusement "SOUND VOLTEX"</span>
+                  <span class="note">公募採用</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/Alkome0x63/status/2062411747538153734"
+                target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Solitary Poison / Konami Amusement "SOUND VOLTEX"</span>
+                  <span class="note">楽曲提供</span>
+                </p>
+              </a>
+            </li>
+          </ol>
+        </li>
+        <li>
+          <p class="text-3xl font-black py-3">2025</p>
+          <ol>
+            <li>
+              <a href="https://www.youtube.com/watch?v=tEjdxbzzcXM&t=9803s" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Tidal / KodamaSounds "YGGDRASIL :RECREATION"</span>
+                  <span class="note">楽曲提供</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/Alkome0x63/status/1979797235694190687" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Ablaze / NGU3rd</span>
+                  <span class="note">楽曲提供</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=tHiNZQ7UkH0" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Rising Fist / "ORIENTAL RADIANCE Vol.1"</span>
+                  <span class="note">楽曲提供</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/Alkome0x63/status/1971033874177327242" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Particle Glitch / "Liminality"</span>
+                  <span class="note">公募採用</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=nitPlqBdm8Y" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">flawless. / KodamaSounds "ECLECTIC RESONANCE 2"</span>
+                  <span class="note">楽曲提供</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=dOi_v0YMHt4" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">come again (Alkome Remix)</span>
+                  <span class="note">m-flo / SURF リミックスコンテスト 1次審査通過</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/Alkome0x63/status/1893294155486335148" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">環境メタ / 可不</span>
+                  <span class="note">ボカコレ2025冬 参加</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/PolarisChord573/status/1942782030837866884"
+                target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">Innocent / "ポラリスコード"</span>
+                  <span class="note">収録</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/jubeat_staff/status/1876918365484396551"
+                target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">回せ！グルーヴ開発部 - はらぺこヒーロー / Konami Amusement "jubeat beyond the Ave."</span>
+                  <span class="note">収録(作編曲)</span>
+                </p>
+              </a>
+            </li>
+          </ol>
+        </li>
+        <li>
           <p class="text-3xl font-black py-3">2024</p>
           <ol>
             <li>
-              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/30/index.html#:~:text=FILE%20NO.005-,Lunatic%20Mare,-Alkome(%E7%AC%AC7"
+              <a href="https://www.youtube.com/watch?v=dNE16ZRqcn4" target="_blank" rel="noopener noreferrer">
+                <p>
+                  <span class="title">怠田ユニ - ギガンティック・ラブ</span>
+                  <span class="note">楽曲提供(作曲)</span>
+                </p>
+              </a>
+            </li>
+            <li>
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/30/index.html#:~:text=FILE%20NO.010-,Lunatic%20Mare,-Alkome(%E7%AC%AC7"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Lunatic Mare / Konami Amusement "SOUND VOLTEX"</span>
@@ -18,7 +145,7 @@
           </ol>
           <ol>
             <li>
-              <a href="https://p.eagate.573.jp/game/ddr/25th/music/index.html#:~:text=%E3%81%9F%E3%82%89%E5%AC%89%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%EF%BC%81-,Origin%20Pulsation,-Alkome"
+              <a href="https://p.eagate.573.jp/game/ddr/25th/music/index.html#:~:text=Origin%20Pulsation"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Origin Pulsation / Konami Amusement "Dance Dance Revolution"</span>
@@ -29,7 +156,7 @@
           </ol>
           <ol>
             <li>
-              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/31/index.html#:~:text=FILE%20NO.006-,Inevitable%20Magic,-Alkome(%E7%AC%AC6"
+              <a href="https://p.eagate.573.jp/game/sdvx/sv/p/floor/original/31/index_3.html#:~:text=FILE%20NO.009-,Inevitable%20Magic,-Alkome"
                 target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">Inevitable Magic / Konami Amusement "SOUND VOLTEX"</span>
@@ -68,7 +195,7 @@
               </a>
             </li>
             <li>
-              <a href="https://big-up.style/MyQSjU5Txq" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=oNekPu57yhs" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">NeverDolls - ふらふらぽんぺ</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -85,7 +212,7 @@
               </a>
             </li>
             <li>
-              <a href="https://linkco.re/60tU3cr0?lang=ja" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=y5g5XPfbOjI" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">あげもん！ - 天下無敵の妄想ヒーロー</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -138,7 +265,7 @@
               </a>
             </li>
             <li>
-              <a href="https://linkco.re/0Uq6Gs9X?lang=ja" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=nkKQfOcS7Yk" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">怠田ユニ - 未来スパーク</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -146,7 +273,7 @@
               </a>
             </li>
             <li>
-              <a href="https://t.co/NG8xHFoJwD" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=2z5LwiMgUn8" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">回せ！グルーヴ開発部 - はらぺこヒーロー</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -175,7 +302,7 @@
           <p class="text-3xl font-black py-3">2021</p>
           <ol>
             <li>
-              <a href="https://linkco.re/V4Gx40BF" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=r1r2uPdEyFo" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">あげもん！ - 地球が風邪をひいちゃった</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -183,7 +310,7 @@
               </a>
             </li>
             <li>
-              <a href="https://linkco.re/V4Gx40BF" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=hKv8EfXUdMw" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">あげもん！ - 恋路に迷えばプランB</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -191,7 +318,7 @@
               </a>
             </li>
             <li>
-              <a href="https://ultravybe.lnk.to/asterism" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=bMQrMrKSspY" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">文坂なの - ロマンスを始めよう</span>
                   <span class="note">楽曲提供(作編曲・Mix)</span>
@@ -258,7 +385,7 @@
               </a>
             </li>
             <li>
-              <a href="https://linkco.re/Vd2mVmzd?lang=ja" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=1OSYv2a-es8" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">回せ！グルーヴ開発部 - #FFFFFF</span>
                   <span class="note">楽曲提供(作編曲)</span>
@@ -295,7 +422,7 @@
               </a>
             </li>
             <li>
-              <a href="https://linkco.re/SG69AzG5?lang=ja" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/watch?v=5Q-T8iaquPc" target="_blank" rel="noopener noreferrer">
                 <p>
                   <span class="title">回せ！グルーヴ開発部 - %</span>
                   <span class="note">楽曲提供(作編曲)</span>
