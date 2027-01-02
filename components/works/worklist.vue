@@ -9,7 +9,7 @@
             <li>
               <a href="https://www.youtube.com/watch?v=gxnb9KHn2cc" target="_blank" rel="noopener noreferrer">
                 <p>
-                  <span class="title">Cosmic ERA / Konami Amusement "beatmania IIDX"</span>
+                  <span class="title">Cosmic ERA / BEMANI PRO LEAGUE -SEASON 6- ROUND1 チームイメージミュージック</span>
                   <span class="note">公募採用</span>
                 </p>
               </a>
